@@ -1,0 +1,6 @@
+2026-12-03 00:50:24,283 | INFO | src.core.api_base | POST https://dummyjson.com/auth/products/add | params=None | headers=None | json={'title': 'QA Test Product 2aa7d09d', 'description': 'Created by an automated API test.', 'price': 49.99, 'category': 'smartphones', 'brand': 'QA Brand', 'stock': 10}
+2026-12-03 00:50:24,395 | INFO | src.core.api_base | -> 401 {"message": "Access Token is required"}
+2026-12-03 00:50:24,397 | INFO | src.core.api_base | POST https://dummyjson.com/auth/products/add | params=None | headers={'Authorization': '***'} | json={'title': 'QA Test Product f70cb834', 'description': 'Created by an automated API test.', 'price': 49.99, 'category': 'smartphones', 'brand': 'QA Brand', 'stock': 10}
+2026-12-03 00:50:24,499 | INFO | src.core.api_base | -> 201 {"id": 195, "title": "QA Test Product f70cb834", "price": 49.99, "stock": 10, "description": "Created by an automated API test.", "brand": "QA Brand", "category": "smartphones"}
+2026-12-03 00:50:24,506 | INFO | src.core.api_base | GET https://dummyjson.com/products/195 | params=None | headers=None | json=None
+2026-12-03 00:50:24,612 | INFO | src.core.api_base | -> 404 {"message": "Product with id '195' not found"}

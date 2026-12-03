@@ -1,0 +1,2 @@
+2026-12-03 00:50:23,927 | INFO | src.core.api_base | DELETE https://dummyjson.com/products/99999 | params=None | headers=None | json=None
+2026-12-03 00:50:24,056 | INFO | src.core.api_base | -> 404 {"message": "Product with id '99999' not found"}

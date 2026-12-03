@@ -1,2 +1,0 @@
-2026-12-01 19:42:16,911 | INFO | src.core.api_base | POST https://dummyjson.com/auth/login | params=None | headers=None | json={'password': '***'}
-2026-12-01 19:42:17,095 | INFO | src.core.api_base | -> 400 {"message": "Username and password required"}
