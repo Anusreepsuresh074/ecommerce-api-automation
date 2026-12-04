@@ -1,2 +1,0 @@
-2026-12-03 00:50:23,530 | INFO | src.core.api_base | PATCH https://dummyjson.com/products/99999 | params=None | headers=None | json={'title': 'x'}
-2026-12-03 00:50:23,923 | INFO | src.core.api_base | -> 404 {"message": "Product with id '99999' not found"}
