@@ -1,0 +1,2 @@
+2026-12-05 11:00:55,980 | INFO | src.core.api_base | GET https://dummyjson.com/auth/me | params=None | headers={'Authorization': '***'} | json=None
+2026-12-05 11:00:56,171 | INFO | src.core.api_base | -> 500 {"message": "invalid token"}
