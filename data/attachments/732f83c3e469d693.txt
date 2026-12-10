@@ -1,0 +1,2 @@
+2026-12-10 17:05:29,937 | INFO | src.core.api_base | GET https://dummyjson.com/products | params={'limit': 'abc'} | headers=None | json=None
+2026-12-10 17:05:30,030 | INFO | src.core.api_base | -> 429 {"message": "request limit exceeded, please wait a few seconds"}

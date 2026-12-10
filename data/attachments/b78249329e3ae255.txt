@@ -1,0 +1,6 @@
+2026-12-10 17:05:22,949 | INFO | src.core.api_base | POST https://dummyjson.com/auth/login | params=None | headers=None | json={'username': 'emilys', 'password': '***'}
+2026-12-10 17:05:23,046 | INFO | src.core.api_base | -> 200 {"accessToken": "***", "refreshToken": "***", "id": 1, "username": "emilys", "email": "emily.johnson@x.dummyjson.com", "firstName": "Emily", "lastName": "Johnson", "gender": "female", "image": "https://dummyjson.com/icon/emilys/128"}
+2026-12-10 17:05:23,048 | INFO | src.core.api_base | POST https://dummyjson.com/auth/refresh | params=None | headers=None | json={'refreshToken': '***'}
+2026-12-10 17:05:23,143 | INFO | src.core.api_base | -> 200 {"accessToken": "***", "refreshToken": "***"}
+2026-12-10 17:05:23,145 | INFO | src.core.api_base | POST https://dummyjson.com/auth/refresh | params=None | headers=None | json={'refreshToken': '***'}
+2026-12-10 17:05:23,242 | INFO | src.core.api_base | -> 200 {"accessToken": "***", "refreshToken": "***"}

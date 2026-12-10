@@ -1,4 +1,0 @@
-2026-12-09 15:14:31,861 | INFO | src.core.api_base | POST https://dummyjson.com/auth/refresh | params=None | headers=None | json={'refreshToken': '***'}
-2026-12-09 15:14:32,069 | INFO | src.core.api_base | -> 403 {"message": "Invalid refresh token"}
-2026-12-09 15:14:32,070 | INFO | src.core.api_base | POST https://dummyjson.com/auth/refresh | params=None | headers=None | json={}
-2026-12-09 15:14:32,259 | INFO | src.core.api_base | -> 401 {"message": "Refresh token required"}

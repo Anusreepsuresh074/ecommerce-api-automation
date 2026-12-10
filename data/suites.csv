@@ -1,119 +1,119 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"RULE-products-default-page-30. Verifies: defaults: first page of 30.","72","Default list is the first page of 30","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-sort-by-order. Verifies: sorting covers the whole result.","207","Products sort by price","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-unknown-id-not-found. Verifies: writes to missing products fail clearly.","191","Writes to an unknown product return 404","tests.products","2026-12-09","passed","2026-12-09","TestUpdateDeleteProduct","test_006_update_delete_product","",""
-"RULE-auth-invalid-token-rejected (inferred). Verifies: garbage is refused cleanly.","193","Malformed token is rejected with 401","tests.auth","2026-12-09","skipped","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-products-search-title-description. Verifies: case doesn't matter.","454","Search ignores case","tests.products","2026-12-09","passed","2026-12-09","TestSearchProducts","test_003_search_products","",""
-"RULE-products-invalid-paging-rejected. Verifies: bad skip input is rejected with a reason.","191","Negative skip is rejected with 400","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-auth-refresh-token-required: invalid → 403, missing → 401. Verifies: a bad refresh token is refused.","192","Invalid refresh token is rejected with 403","tests.auth","2026-12-09","passed","2026-12-09","TestRefresh","test_003_refresh","",""
-"Endpoint inventory: every error body is exactly {""message"": <string>}.
-        Verifies: 404 uses the standard body.","208","404 uses the standard error body","tests.products","2026-12-09","passed","2026-12-09","TestGetProduct","test_002_get_product","",""
-"RULE-products-update-response-shape (inferred). Verifies: update and read return the same shape.","597","Update response has the same shape as GET","tests.products","2026-12-09","skipped","2026-12-09","TestUpdateDeleteProduct","test_006_update_delete_product","",""
-"RULE-products-add-validates-body (inferred). Verifies: a product needs content.","189","Empty body is rejected","tests.products","2026-12-09","skipped","2026-12-09","TestAddProduct","test_005_add_product","",""
-"RULE-products-modified-date-filter. Verifies: the date filter keeps exactly the products in range.","473","modifiedAfter / modifiedBefore keep exactly the products in range","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-update-response-shape (inferred). Verifies: update and read return the same shape.","613","Update response has the same shape as GET","tests.products","2026-12-09","skipped","2026-12-09","TestUpdateDeleteProduct","test_006_update_delete_product","",""
-"RULE-auth-invalid-token-rejected (inferred). Verifies: the documented header format is enforced.","199","Token without the Bearer prefix is rejected","tests.auth","2026-12-09","skipped","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-auth-login-requires-credentials: missing username/password → 400.
-        Verifies: required fields are enforced.","191","Username and password are both required","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-select-fields: comma-separated or repeated select; id always included.
-        Verifies: field selection trims the payload.","194","select returns only the requested fields","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-auth-bearer-required-on-auth-routes. Verifies: protected update/delete are locked.","443","Protected update and delete require a token","tests.products","2026-12-09","passed","2026-12-09","TestProtectedProductRoutes","test_007_protected_routes","",""
-"RULE-auth-invalid-token-rejected (inferred). Verifies: a forged signature is refused.","191","Forged signature is rejected with 401","tests.auth","2026-12-09","skipped","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-auth-expiry-configurable: expiresInMins optional, default 60, max 43200.
-        Verifies: no expiresInMins gives the documented default.","213","Token lifetime defaults to 60 minutes","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-invalid-paging-rejected. Verifies: bad paging input is rejected with a reason.","186","Invalid limit is rejected with 400","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-writes-simulated. Verifies: read-your-write: the change is returned but not saved.","604","PATCH returns the change but does not persist it","tests.products","2026-12-09","passed","2026-12-09","TestUpdateDeleteProduct","test_006_update_delete_product","",""
-"RULE-products-limit-skip-paginate. Verifies: skip/limit pick the exact window.","234","limit and skip select the right window","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-modified-date-filter. Verifies: the date filter keeps exactly the products in range.","454","modifiedAfter / modifiedBefore keep exactly the products in range","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"Endpoint inventory: every error body is exactly {""message"": <string>}.
-        Verifies: every login error is the standard {message} body.","373","Login errors use the standard error body","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-categories-lists-agree. Verifies: the two category routes list the same categories.","419","The two category routes agree","tests.products","2026-12-09","passed","2026-12-09","TestCategories","test_004_categories","",""
-"RULE-auth-me-hides-sensitive-fields (inferred). Verifies: no secrets in the identity response.","193","Current user response hides sensitive data","tests.auth","2026-12-09","skipped","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-products-modified-date-filter + RULE-products-category-filter.
-        Verifies: filters combine as documented.","438","Category filter combines with the date filter","tests.products","2026-12-09","passed","2026-12-09","TestCategories","test_004_categories","",""
-"RULE-products-sort-by-order (observed live: unknown sortBy ignored).
-        Verifies: pins the observed fallback for an unknown field.","198","Unknown sort field is ignored","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"Endpoint inventory: Product. Verifies: a single product has exactly the Product shape.","32","A product matches Product","tests.products","2026-12-09","passed","2026-12-09","TestGetProduct","test_002_get_product","",""
-"Endpoint inventory: every error body is exactly {""message"": <string>}.
-        Verifies: refresh errors use the standard body.","401","Refresh errors use the standard error body","tests.auth","2026-12-09","passed","2026-12-09","TestRefresh","test_003_refresh","",""
-"RULE-products-writes-simulated (docs: returns isDeleted & deletedOn; ""will not delete it"").
-        Verifies: delete returns the marker; the product still exists.","608","DELETE returns the deleted marker; the product still exists","tests.products","2026-12-09","passed","2026-12-09","TestUpdateDeleteProduct","test_006_update_delete_product","",""
-"RULE-auth-invalid-token-rejected (inferred). Verifies: a non-Bearer scheme is refused.","193","Wrong auth scheme is rejected with 401","tests.auth","2026-12-09","skipped","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-products-search-title-description. Verifies: every hit is relevant.","228","Every search hit matches the term","tests.products","2026-12-09","passed","2026-12-09","TestSearchProducts","test_003_search_products","",""
-"RULE-products-unknown-id-not-found. Verifies: unknown ids fail with a useful message.","208","Unknown product id returns 404 with a reason","tests.products","2026-12-09","passed","2026-12-09","TestGetProduct","test_002_get_product","",""
-"RULE-auth-expiry-configurable (docs: refresh expiresInMins applies to the access token).
-        Verifies: the new access token gets the requested lifetime.","216","Refresh honours expiresInMins for the new access token","tests.auth","2026-12-09","passed","2026-12-09","TestRefresh","test_003_refresh","",""
-"RULE-products-modified-date-filter. Verifies: the date filter keeps exactly the products in range.","449","modifiedAfter / modifiedBefore keep exactly the products in range","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-search-title-description + RULE-products-limit-skip-paginate.
-        Verifies: search results page like the list.","456","Search results can be paginated","tests.products","2026-12-09","passed","2026-12-09","TestSearchProducts","test_003_search_products","",""
-"RULE-auth-refresh-issues-new-pair. Verifies: refresh returns exactly the two tokens.","193","Refresh response matches RefreshResponse exactly","tests.auth","2026-12-09","passed","2026-12-09","TestRefresh","test_003_refresh","",""
-"RULE-products-limit-skip-paginate. Verifies: limit=0 means no limit.","505","limit=0 returns every product","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-auth-bearer-required-on-auth-routes. Verifies: protected update/delete are locked.","437","Protected update and delete require a token","tests.products","2026-12-09","passed","2026-12-09","TestProtectedProductRoutes","test_007_protected_routes","",""
-"RULE-auth-login-returns-token-pair: login returns identity + access and refresh JWTs.
-        Verifies: valid credentials log the user in.","231","Valid credentials return a token pair","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-limit-skip-paginate. Verifies: page 2 continues where page 1 ended.","452","Consecutive pages do not overlap","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-search-title-description (observed live: empty q → all).
-        Verifies: pins the observed empty-q behaviour.","447","Empty query returns the whole catalog","tests.products","2026-12-09","passed","2026-12-09","TestSearchProducts","test_003_search_products","",""
-"RULE-auth-login-sets-token-cookies: tokens are returned in the body and set as cookies.
-        Verifies: browser clients get the tokens as cookies.","225","Login sets both token cookies","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-auth-expiry-configurable (observed live: 0 → 30 days). Verifies: pins the observed meaning of 0.","189","expiresInMins 0 gives a 30-day token","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"Endpoint inventory: list item and detail record are identical (observed live).
-        Verifies: both routes return the same record.","416","List and detail return the same record","tests.products","2026-12-09","passed","2026-12-09","TestGetProduct","test_002_get_product","",""
-"RULE-auth-bad-credentials-generic-error: wrong password and unknown user both return 400
-        ""Invalid credentials"". Verifies: no login, and no hint which usernames exist.","187","Bad credentials are rejected without saying which","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-unknown-id-not-found. Verifies: unknown ids fail with a useful message.","211","Unknown product id returns 404 with a reason","tests.products","2026-12-09","passed","2026-12-09","TestGetProduct","test_002_get_product","",""
-"RULE-products-unknown-id-not-found. Verifies: unknown ids fail with a useful message.","209","Unknown product id returns 404 with a reason","tests.products","2026-12-09","passed","2026-12-09","TestGetProduct","test_002_get_product","",""
-"RULE-products-search-title-description. Verifies: no match is an empty result, not an error.","215","No match returns an empty result","tests.products","2026-12-09","passed","2026-12-09","TestSearchProducts","test_003_search_products","",""
-"RULE-products-delay-max-5000. Verifies: the documented delay range is enforced.","187","delay is limited to 5000 ms","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-unknown-id-not-found. Verifies: writes to missing products fail clearly.","191","Writes to an unknown product return 404","tests.products","2026-12-09","passed","2026-12-09","TestUpdateDeleteProduct","test_006_update_delete_product","",""
-"RULE-auth-bad-credentials-generic-error: wrong password and unknown user both return 400
-        ""Invalid credentials"". Verifies: no login, and no hint which usernames exist.","188","Bad credentials are rejected without saying which","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"Endpoint inventory: every error body is exactly {""message"": <string>}.
-        Verifies: validation errors use the standard body.","619","List validation errors use the standard error body","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-auth-login-returns-token-pair. Verifies: the login body has exactly the documented fields.","336","Login response matches LoginResponse exactly","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-sort-by-order. Verifies: sorting covers the whole result.","204","Products sort by price","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-auth-bearer-required-on-auth-routes. Verifies: the protected write route is locked.","584","Protected add requires a token","tests.products","2026-12-09","passed","2026-12-09","TestProtectedProductRoutes","test_007_protected_routes","",""
-"RULE-auth-bearer-required-on-auth-routes. Verifies: no token, no access.","192","Missing token is rejected with 401","tests.auth","2026-12-09","passed","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"Endpoint inventory: GET /products/{id}. Verifies: a product can be fetched by id.","26","Get a product by id","tests.products","2026-12-09","passed","2026-12-09","TestGetProduct","test_002_get_product","",""
-"RULE-auth-bearer-required-on-auth-routes: /auth/* take Authorization: Bearer <token>.
-        Verifies: a valid token identifies its user.","198","Valid Bearer token returns the current user","tests.auth","2026-12-09","passed","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-products-category-filter. Verifies: an unknown category is empty, not 404.","214","Unknown category returns an empty list","tests.products","2026-12-09","passed","2026-12-09","TestCategories","test_004_categories","",""
-"RULE-auth-login-returns-token-pair. Verifies: the token itself names the logged-in user.","211","Access token claims identify the user","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-auth-refresh-issues-new-pair. Verifies: the cookie path works (docs).","194","Refresh accepts the refreshToken cookie","tests.auth","2026-12-09","passed","2026-12-09","TestRefresh","test_003_refresh","",""
-"RULE-auth-token-types-not-interchangeable (inferred). Verifies: tokens can't be swapped (other direction).","208","Access token cannot be used as a refresh token","tests.auth","2026-12-09","skipped","2026-12-09","TestRefresh","test_003_refresh","",""
-"RULE-auth-refresh-token-single-use (inferred). Verifies: a refresh token is single-use.","587","A used refresh token cannot be reused","tests.auth","2026-12-09","skipped","2026-12-09","TestRefresh","test_003_refresh","",""
 "RULE-auth-expired-token-rejected + RULE-auth-refresh-issues-new-pair.
-        Verifies: the full lifecycle — works → expires → refresh recovers.","65160","Expired token is rejected, then refresh recovers","tests.auth","2026-12-09","passed","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-products-select-fields: comma-separated or repeated select; id always included.
-        Verifies: field selection trims the payload.","198","select returns only the requested fields","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"Endpoint inventory: ProductList / Product (21 required fields, brand optional, no extras).
-        Verifies: every item on a page is a valid Product.","559","Every product in the catalog matches Product","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-auth-expiry-configurable. Verifies: the requested lifetime is honoured at both ends.","307","Token lifetime follows expiresInMins","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-writes-simulated. Verifies: read-your-write: the documented simulation.","404","An added product is not persisted","tests.products","2026-12-09","passed","2026-12-09","TestAddProduct","test_005_add_product","",""
-"RULE-products-modified-date-filter. Verifies: a bad date is rejected with a reason.","210","Invalid modifiedAfter date is rejected with 400","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-writes-simulated. Verifies: add returns the product with a new id.","388","Add echoes the product with a new id","tests.products","2026-12-09","passed","2026-12-09","TestAddProduct","test_005_add_product","",""
-"RULE-auth-login-requires-credentials: missing username/password → 400.
-        Verifies: required fields are enforced.","187","Username and password are both required","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-unknown-id-not-found. Verifies: writes to missing products fail clearly.","191","Writes to an unknown product return 404","tests.products","2026-12-09","passed","2026-12-09","TestUpdateDeleteProduct","test_006_update_delete_product","",""
-"RULE-products-limit-skip-paginate. Verifies: paging past the end is safe.","390","Skipping past the end returns an empty page","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-auth-cookie-token-accepted. Verifies: the cookie path works like the header.","198","Access token is accepted as a cookie","tests.auth","2026-12-09","passed","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-auth-expiry-configurable. Verifies: a negative lifetime is a client error.","188","Negative lifetime is rejected with 400","tests.auth","2026-12-09","skipped","2026-12-09","TestLogin","test_001_login","",""
-"RULE-products-delay-max-5000. Verifies: the documented delay range is enforced.","5224","delay is limited to 5000 ms","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-auth-refresh-issues-new-pair: new pair without username/password; token in body or cookie.
-        Verifies: a refresh token buys a working access token.","395","Refresh issues a working access token","tests.auth","2026-12-09","passed","2026-12-09","TestRefresh","test_003_refresh","",""
+        Verifies: the full lifecycle — works → expires → refresh recovers.","64932","Expired token is rejected, then refresh recovers","tests.auth","2026-12-10","passed","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-products-modified-date-filter. Verifies: the date filter keeps exactly the products in range.","221","modifiedAfter / modifiedBefore keep exactly the products in range","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-search-title-description. Verifies: case doesn't matter.","227","Search ignores case","tests.products","2026-12-10","passed","2026-12-10","TestSearchProducts","test_003_search_products","",""
+"RULE-auth-refresh-issues-new-pair. Verifies: the cookie path works (docs).","113","Refresh accepts the refreshToken cookie","tests.auth","2026-12-10","passed","2026-12-10","TestRefresh","test_003_refresh","",""
+"RULE-products-unknown-id-not-found. Verifies: unknown ids fail with a useful message.","109","Unknown product id returns 404 with a reason","tests.products","2026-12-10","passed","2026-12-10","TestGetProduct","test_002_get_product","",""
 "Endpoint inventory: every error body is exactly {""message"": <string>}.
-        Verifies: auth errors use the standard {message} body.","197","Protected-route errors use the standard error body","tests.auth","2026-12-09","passed","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-auth-refresh-token-required. Verifies: the refresh token is required.","191","Missing refresh token is rejected with 401","tests.auth","2026-12-09","passed","2026-12-09","TestRefresh","test_003_refresh","",""
+        Verifies: auth errors use the standard {message} body.","121","Protected-route errors use the standard error body","tests.auth","2026-12-10","passed","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-products-limit-skip-paginate. Verifies: skip/limit pick the exact window.","110","limit and skip select the right window","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"Endpoint inventory: GET /products/{id}. Verifies: a product can be fetched by id.","36","Get a product by id","tests.products","2026-12-10","passed","2026-12-10","TestGetProduct","test_002_get_product","",""
+"RULE-products-writes-simulated. Verifies: add returns the product with a new id.","193","Add echoes the product with a new id","tests.products","2026-12-10","passed","2026-12-10","TestAddProduct","test_005_add_product","",""
+"RULE-auth-bearer-required-on-auth-routes. Verifies: the protected write route is locked.","0","Protected add requires a token","tests.products","2026-12-10","failed","2026-12-10","TestProtectedProductRoutes","test_007_protected_routes","",""
+"RULE-products-categories-lists-agree. Verifies: the two category routes list the same categories.","191","The two category routes agree","tests.products","2026-12-10","passed","2026-12-10","TestCategories","test_004_categories","",""
+"RULE-auth-expiry-configurable (observed live: 0 → 30 days). Verifies: pins the observed meaning of 0.","103","expiresInMins 0 gives a 30-day token","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-products-add-validates-body (inferred). Verifies: a product needs content.","105","Empty body is rejected","tests.products","2026-12-10","skipped","2026-12-10","TestAddProduct","test_005_add_product","",""
+"RULE-auth-login-sets-token-cookies: tokens are returned in the body and set as cookies.
+        Verifies: browser clients get the tokens as cookies.","98","Login sets both token cookies","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-products-update-response-shape (inferred). Verifies: update and read return the same shape.","336","Update response has the same shape as GET","tests.products","2026-12-10","skipped","2026-12-10","TestUpdateDeleteProduct","test_006_update_delete_product","",""
+"Endpoint inventory: every error body is exactly {""message"": <string>}.
+        Verifies: refresh errors use the standard body.","197","Refresh errors use the standard error body","tests.auth","2026-12-10","passed","2026-12-10","TestRefresh","test_003_refresh","",""
+"RULE-auth-bearer-required-on-auth-routes. Verifies: protected update/delete are locked.","0","Protected update and delete require a token","tests.products","2026-12-10","failed","2026-12-10","TestProtectedProductRoutes","test_007_protected_routes","",""
+"RULE-products-writes-simulated. Verifies: read-your-write: the documented simulation.","193","An added product is not persisted","tests.products","2026-12-10","passed","2026-12-10","TestAddProduct","test_005_add_product","",""
+"RULE-auth-refresh-token-single-use (inferred). Verifies: a refresh token is single-use.","294","A used refresh token cannot be reused","tests.auth","2026-12-10","skipped","2026-12-10","TestRefresh","test_003_refresh","",""
+"RULE-auth-login-returns-token-pair: login returns identity + access and refresh JWTs.
+        Verifies: valid credentials log the user in.","187","Valid credentials return a token pair","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-auth-refresh-issues-new-pair. Verifies: refresh returns exactly the two tokens.","121","Refresh response matches RefreshResponse exactly","tests.auth","2026-12-10","passed","2026-12-10","TestRefresh","test_003_refresh","",""
+"RULE-auth-expiry-configurable. Verifies: the requested lifetime is honoured at both ends.","97","Token lifetime follows expiresInMins","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-auth-expiry-configurable. Verifies: the requested lifetime is honoured at both ends.","167","Token lifetime follows expiresInMins","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-products-invalid-paging-rejected. Verifies: bad paging input is rejected with a reason.","95","Invalid limit is rejected with 400","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-unknown-id-not-found. Verifies: writes to missing products fail clearly.","96","Writes to an unknown product return 404","tests.products","2026-12-10","passed","2026-12-10","TestUpdateDeleteProduct","test_006_update_delete_product","",""
+"RULE-auth-bearer-required-on-auth-routes. Verifies: no token, no access.","108","Missing token is rejected with 401","tests.auth","2026-12-10","passed","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-auth-refresh-issues-new-pair: new pair without username/password; token in body or cookie.
+        Verifies: a refresh token buys a working access token.","253","Refresh issues a working access token","tests.auth","2026-12-10","passed","2026-12-10","TestRefresh","test_003_refresh","",""
+"Endpoint inventory: every error body is exactly {""message"": <string>}.
+        Verifies: validation errors use the standard body.","94","List validation errors use the standard error body","tests.products","2026-12-10","failed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-auth-expiry-configurable: expiresInMins optional, default 60, max 43200.
+        Verifies: no expiresInMins gives the documented default.","113","Token lifetime defaults to 60 minutes","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-auth-cookie-token-accepted. Verifies: the cookie path works like the header.","113","Access token is accepted as a cookie","tests.auth","2026-12-10","passed","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-products-select-fields: comma-separated or repeated select; id always included.
+        Verifies: field selection trims the payload.","104","select returns only the requested fields","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-limit-skip-paginate. Verifies: page 2 continues where page 1 ended.","223","Consecutive pages do not overlap","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-search-title-description. Verifies: no match is an empty result, not an error.","99","No match returns an empty result","tests.products","2026-12-10","passed","2026-12-10","TestSearchProducts","test_003_search_products","",""
+"RULE-products-unknown-id-not-found. Verifies: writes to missing products fail clearly.","93","Writes to an unknown product return 404","tests.products","2026-12-10","passed","2026-12-10","TestUpdateDeleteProduct","test_006_update_delete_product","",""
+"RULE-products-modified-date-filter + RULE-products-category-filter.
+        Verifies: filters combine as documented.","217","Category filter combines with the date filter","tests.products","2026-12-10","passed","2026-12-10","TestCategories","test_004_categories","",""
+"RULE-auth-refresh-token-required. Verifies: the refresh token is required.","109","Missing refresh token is rejected with 401","tests.auth","2026-12-10","passed","2026-12-10","TestRefresh","test_003_refresh","",""
+"RULE-products-search-title-description. Verifies: every hit is relevant.","110","Every search hit matches the term","tests.products","2026-12-10","passed","2026-12-10","TestSearchProducts","test_003_search_products","",""
+"RULE-products-modified-date-filter. Verifies: the date filter keeps exactly the products in range.","216","modifiedAfter / modifiedBefore keep exactly the products in range","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-limit-skip-paginate. Verifies: paging past the end is safe.","251","Skipping past the end returns an empty page","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-auth-invalid-token-rejected (inferred). Verifies: the documented header format is enforced.","102","Token without the Bearer prefix is rejected","tests.auth","2026-12-10","skipped","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-auth-expiry-configurable (docs: refresh expiresInMins applies to the access token).
+        Verifies: the new access token gets the requested lifetime.","106","Refresh honours expiresInMins for the new access token","tests.auth","2026-12-10","passed","2026-12-10","TestRefresh","test_003_refresh","",""
+"RULE-products-default-page-30. Verifies: defaults: first page of 30.","102","Default list is the first page of 30","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-sort-by-order. Verifies: sorting covers the whole result.","106","Products sort by price","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-auth-invalid-token-rejected (inferred). Verifies: a non-Bearer scheme is refused.","110","Wrong auth scheme is rejected with 401","tests.auth","2026-12-10","skipped","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-auth-refresh-token-required: invalid → 403, missing → 401. Verifies: a bad refresh token is refused.","135","Invalid refresh token is rejected with 403","tests.auth","2026-12-10","passed","2026-12-10","TestRefresh","test_003_refresh","",""
+"RULE-products-search-title-description + RULE-products-limit-skip-paginate.
+        Verifies: search results page like the list.","217","Search results can be paginated","tests.products","2026-12-10","passed","2026-12-10","TestSearchProducts","test_003_search_products","",""
+"RULE-products-invalid-paging-rejected. Verifies: bad paging input is rejected with a reason.","121","Invalid limit is rejected with 400","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-auth-login-returns-token-pair. Verifies: the login body has exactly the documented fields.","153","Login response matches LoginResponse exactly","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-auth-expiry-configurable. Verifies: one over the max is a client error.","138","Lifetime above the maximum is rejected with 400","tests.auth","2026-12-10","skipped","2026-12-10","TestLogin","test_001_login","",""
+"RULE-auth-bearer-required-on-auth-routes: /auth/* take Authorization: Bearer <token>.
+        Verifies: a valid token identifies its user.","119","Valid Bearer token returns the current user","tests.auth","2026-12-10","passed","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-products-category-filter. Verifies: an unknown category is empty, not 404.","100","Unknown category returns an empty list","tests.products","2026-12-10","passed","2026-12-10","TestCategories","test_004_categories","",""
+"RULE-products-limit-skip-paginate. Verifies: limit=0 means no limit.","258","limit=0 returns every product","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-sort-by-order. Verifies: sorting covers the whole result.","107","Products sort by price","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-category-filter. Verifies: the filter is exact.","108","Category filter returns only that category","tests.products","2026-12-10","passed","2026-12-10","TestCategories","test_004_categories","",""
+"RULE-products-modified-date-filter. Verifies: a bad date is rejected with a reason.","95","Invalid modifiedAfter date is rejected with 400","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-auth-token-types-not-interchangeable (inferred). Verifies: tokens can't be swapped.","106","Refresh token cannot be used as an access token","tests.auth","2026-12-10","skipped","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-products-invalid-paging-rejected. Verifies: bad skip input is rejected with a reason.","95","Negative skip is rejected with 400","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-unknown-id-not-found. Verifies: writes to missing products fail clearly.","116","Writes to an unknown product return 404","tests.products","2026-12-10","passed","2026-12-10","TestUpdateDeleteProduct","test_006_update_delete_product","",""
+"RULE-auth-bad-credentials-generic-error: wrong password and unknown user both return 400
+        ""Invalid credentials"". Verifies: no login, and no hint which usernames exist.","107","Bad credentials are rejected without saying which","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
 "RULE-auth-login-requires-credentials: missing username/password → 400.
-        Verifies: required fields are enforced.","188","Username and password are both required","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-auth-token-types-not-interchangeable (inferred). Verifies: tokens can't be swapped.","193","Refresh token cannot be used as an access token","tests.auth","2026-12-09","skipped","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-products-add-validates-body (inferred). Verifies: field types are validated.","196","Wrong price type is rejected","tests.products","2026-12-09","skipped","2026-12-09","TestAddProduct","test_005_add_product","",""
-"RULE-auth-bearer-required-on-auth-routes. Verifies: the /auth/ mirror of a public route is locked.","394","Protected product list requires a token","tests.products","2026-12-09","passed","2026-12-09","TestProtectedProductRoutes","test_007_protected_routes","",""
-"RULE-products-writes-simulated. Verifies: the change is applied, other fields kept.","602","PUT applies the change and keeps other fields","tests.products","2026-12-09","passed","2026-12-09","TestUpdateDeleteProduct","test_006_update_delete_product","",""
-"RULE-products-invalid-paging-rejected. Verifies: bad paging input is rejected with a reason.","186","Invalid limit is rejected with 400","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
-"RULE-products-category-filter. Verifies: the filter is exact.","222","Category filter returns only that category","tests.products","2026-12-09","passed","2026-12-09","TestCategories","test_004_categories","",""
-"RULE-products-sort-by-order. Verifies: bad sort input is rejected with a reason.","186","Invalid sort order is rejected with 400","tests.products","2026-12-09","passed","2026-12-09","TestListProducts","test_001_list_products","",""
+        Verifies: required fields are enforced.","99","Username and password are both required","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-products-writes-simulated. Verifies: the change is applied, other fields kept.","318","PUT applies the change and keeps other fields","tests.products","2026-12-10","passed","2026-12-10","TestUpdateDeleteProduct","test_006_update_delete_product","",""
+"RULE-products-unknown-id-not-found. Verifies: unknown ids fail with a useful message.","95","Unknown product id returns 404 with a reason","tests.products","2026-12-10","passed","2026-12-10","TestGetProduct","test_002_get_product","",""
+"Endpoint inventory: ProductList / Product (21 required fields, brand optional, no extras).
+        Verifies: every item on a page is a valid Product.","282","Every product in the catalog matches Product","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-modified-date-filter. Verifies: the date filter keeps exactly the products in range.","227","modifiedAfter / modifiedBefore keep exactly the products in range","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"Endpoint inventory: list item and detail record are identical (observed live).
+        Verifies: both routes return the same record.","206","List and detail return the same record","tests.products","2026-12-10","passed","2026-12-10","TestGetProduct","test_002_get_product","",""
+"RULE-products-add-validates-body (inferred). Verifies: field types are validated.","94","Wrong price type is rejected","tests.products","2026-12-10","skipped","2026-12-10","TestAddProduct","test_005_add_product","",""
+"RULE-products-delay-max-5000. Verifies: the documented delay range is enforced.","95","delay is limited to 5000 ms","tests.products","2026-12-10","failed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-search-title-description (observed live: empty q → all).
+        Verifies: pins the observed empty-q behaviour.","210","Empty query returns the whole catalog","tests.products","2026-12-10","passed","2026-12-10","TestSearchProducts","test_003_search_products","",""
+"RULE-auth-invalid-token-rejected (inferred). Verifies: a forged signature is refused.","101","Forged signature is rejected with 401","tests.auth","2026-12-10","skipped","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"Endpoint inventory: every error body is exactly {""message"": <string>}.
+        Verifies: 404 uses the standard body.","95","404 uses the standard error body","tests.products","2026-12-10","passed","2026-12-10","TestGetProduct","test_002_get_product","",""
+"RULE-products-writes-simulated (docs: returns isDeleted & deletedOn; ""will not delete it"").
+        Verifies: delete returns the marker; the product still exists.","308","DELETE returns the deleted marker; the product still exists","tests.products","2026-12-10","passed","2026-12-10","TestUpdateDeleteProduct","test_006_update_delete_product","",""
+"Endpoint inventory: Product. Verifies: a single product has exactly the Product shape.","28","A product matches Product","tests.products","2026-12-10","passed","2026-12-10","TestGetProduct","test_002_get_product","",""
+"RULE-auth-login-requires-credentials: missing username/password → 400.
+        Verifies: required fields are enforced.","110","Username and password are both required","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-products-delay-max-5000. Verifies: the documented delay range is enforced.","5102","delay is limited to 5000 ms","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-writes-simulated. Verifies: read-your-write: the change is returned but not saved.","303","PATCH returns the change but does not persist it","tests.products","2026-12-10","passed","2026-12-10","TestUpdateDeleteProduct","test_006_update_delete_product","",""
+"RULE-auth-invalid-token-rejected (inferred). Verifies: garbage is refused cleanly.","102","Malformed token is rejected with 401","tests.auth","2026-12-10","skipped","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-auth-bearer-required-on-auth-routes. Verifies: the /auth/ mirror of a public route is locked.","0","Protected product list requires a token","tests.products","2026-12-10","failed","2026-12-10","TestProtectedProductRoutes","test_007_protected_routes","",""
+"RULE-products-unknown-id-not-found. Verifies: unknown ids fail with a useful message.","94","Unknown product id returns 404 with a reason","tests.products","2026-12-10","passed","2026-12-10","TestGetProduct","test_002_get_product","",""
+"RULE-auth-expiry-configurable. Verifies: a negative lifetime is a client error.","110","Negative lifetime is rejected with 400","tests.auth","2026-12-10","skipped","2026-12-10","TestLogin","test_001_login","",""
 "Endpoint inventory: CurrentUser (identity fields + other user fields).
-        Verifies: identity fields a client relies on are present and typed.","194","Current user matches CurrentUser","tests.auth","2026-12-09","passed","2026-12-09","TestCurrentUser","test_002_current_user","",""
-"RULE-auth-expiry-configurable. Verifies: the requested lifetime is honoured at both ends.","223","Token lifetime follows expiresInMins","tests.auth","2026-12-09","passed","2026-12-09","TestLogin","test_001_login","",""
-"RULE-auth-expiry-configurable. Verifies: one over the max is a client error.","199","Lifetime above the maximum is rejected with 400","tests.auth","2026-12-09","skipped","2026-12-09","TestLogin","test_001_login","",""
+        Verifies: identity fields a client relies on are present and typed.","106","Current user matches CurrentUser","tests.auth","2026-12-10","passed","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-auth-token-types-not-interchangeable (inferred). Verifies: tokens can't be swapped (other direction).","135","Access token cannot be used as a refresh token","tests.auth","2026-12-10","skipped","2026-12-10","TestRefresh","test_003_refresh","",""
+"Endpoint inventory: every error body is exactly {""message"": <string>}.
+        Verifies: every login error is the standard {message} body.","192","Login errors use the standard error body","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-products-select-fields: comma-separated or repeated select; id always included.
+        Verifies: field selection trims the payload.","115","select returns only the requested fields","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-products-sort-by-order. Verifies: bad sort input is rejected with a reason.","95","Invalid sort order is rejected with 400","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-auth-login-returns-token-pair. Verifies: the token itself names the logged-in user.","101","Access token claims identify the user","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-auth-me-hides-sensitive-fields (inferred). Verifies: no secrets in the identity response.","114","Current user response hides sensitive data","tests.auth","2026-12-10","skipped","2026-12-10","TestCurrentUser","test_002_current_user","",""
+"RULE-auth-bad-credentials-generic-error: wrong password and unknown user both return 400
+        ""Invalid credentials"". Verifies: no login, and no hint which usernames exist.","108","Bad credentials are rejected without saying which","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-auth-bearer-required-on-auth-routes. Verifies: protected update/delete are locked.","0","Protected update and delete require a token","tests.products","2026-12-10","failed","2026-12-10","TestProtectedProductRoutes","test_007_protected_routes","",""
+"RULE-products-sort-by-order (observed live: unknown sortBy ignored).
+        Verifies: pins the observed fallback for an unknown field.","103","Unknown sort field is ignored","tests.products","2026-12-10","passed","2026-12-10","TestListProducts","test_001_list_products","",""
+"RULE-auth-login-requires-credentials: missing username/password → 400.
+        Verifies: required fields are enforced.","107","Username and password are both required","tests.auth","2026-12-10","passed","2026-12-10","TestLogin","test_001_login","",""
+"RULE-products-update-response-shape (inferred). Verifies: update and read return the same shape.","329","Update response has the same shape as GET","tests.products","2026-12-10","skipped","2026-12-10","TestUpdateDeleteProduct","test_006_update_delete_product","",""
