@@ -1,0 +1,2 @@
+2026-12-12 17:08:35,219 | INFO | src.core.api_base | GET https://dummyjson.com/auth/me | params=None | headers=None | json=None
+2026-12-12 17:08:35,255 | INFO | src.core.api_base | -> 401 {"message": "Access Token is required"}
