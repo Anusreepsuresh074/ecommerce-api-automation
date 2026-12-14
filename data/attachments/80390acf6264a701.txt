@@ -1,4 +1,0 @@
-2026-12-13 16:23:54,952 | INFO | src.core.api_base | POST https://dummyjson.com/products/add | params=None | headers=None | json={'title': 'QA Test Product 471ff7cb', 'description': 'Created by an automated API test.', 'price': 49.99, 'category': 'smartphones', 'brand': 'QA Brand', 'stock': 10}
-2026-12-13 16:23:55,001 | INFO | src.core.api_base | -> 201 {"id": 195, "title": "QA Test Product 471ff7cb", "price": 49.99, "stock": 10, "description": "Created by an automated API test.", "brand": "QA Brand", "category": "smartphones"}
-2026-12-13 16:23:55,011 | INFO | src.core.api_base | GET https://dummyjson.com/products/195 | params=None | headers=None | json=None
-2026-12-13 16:23:55,080 | INFO | src.core.api_base | -> 404 {"message": "Product with id '195' not found"}
