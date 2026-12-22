@@ -1,0 +1,2 @@
+2026-12-22 09:20:49,892 | INFO | src.core.api_base | GET https://dummyjson.com/products | params={'skip': -1} | headers=None | json=None
+2026-12-22 09:20:50,088 | INFO | src.core.api_base | -> 400 {"message": "Invalid 'skip' - should be a positive number"}

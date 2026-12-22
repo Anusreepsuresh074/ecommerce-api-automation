@@ -1,0 +1,2 @@
+2026-12-22 09:21:53,777 | INFO | src.core.api_base | GET https://dummyjson.com/auth/me | params=None | headers={'Authorization': '***'} | json=None
+2026-12-22 09:21:53,960 | INFO | src.core.api_base | -> 500 {"message": "invalid signature"}
