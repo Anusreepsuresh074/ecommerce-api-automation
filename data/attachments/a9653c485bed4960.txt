@@ -1,2 +1,0 @@
-2026-12-22 09:20:51,671 | INFO | src.core.api_base | GET https://dummyjson.com/products/abc | params=None | headers=None | json=None
-2026-12-22 09:20:51,853 | INFO | src.core.api_base | -> 404 {"message": "Product with id 'abc' not found"}
