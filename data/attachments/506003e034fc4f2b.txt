@@ -1,0 +1,2 @@
+2026-12-25 09:18:56,948 | INFO | src.core.api_base | POST https://dummyjson.com/auth/refresh | params=None | headers=None | json={'refreshToken': '***', 'expiresInMins': 5}
+2026-12-25 09:18:56,967 | INFO | src.core.api_base | -> 200 {"accessToken": "***", "refreshToken": "***"}
