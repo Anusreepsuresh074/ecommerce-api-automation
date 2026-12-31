@@ -1,2 +1,0 @@
-2026-12-30 09:41:23,239 | INFO | src.core.api_base | POST https://dummyjson.com/products/add | params=None | headers=None | json={}
-2026-12-30 09:41:23,279 | INFO | src.core.api_base | -> 201 {"id": 195}
