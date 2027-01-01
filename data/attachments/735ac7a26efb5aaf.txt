@@ -1,0 +1,2 @@
+2027-01-01 09:59:56,216 | INFO | src.core.api_base | GET https://dummyjson.com/products/category/no-such-category | params=None | headers=None | json=None
+2027-01-01 09:59:56,297 | INFO | src.core.api_base | -> 200 {"products": [], "total": 0, "skip": 0, "limit": 0}

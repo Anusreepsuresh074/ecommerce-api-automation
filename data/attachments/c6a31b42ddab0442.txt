@@ -1,0 +1,4 @@
+2027-01-01 09:59:54,424 | INFO | src.core.api_base | POST https://dummyjson.com/auth/login | params=None | headers=None | json={'username': 'emilys', 'password': '***'}
+2027-01-01 09:59:54,513 | INFO | src.core.api_base | -> 400 {"message": "Invalid credentials"}
+2027-01-01 09:59:54,514 | INFO | src.core.api_base | POST https://dummyjson.com/auth/login | params=None | headers=None | json={}
+2027-01-01 09:59:54,613 | INFO | src.core.api_base | -> 400 {"message": "Username and password required"}

@@ -1,0 +1,2 @@
+2027-01-01 09:59:53,589 | INFO | src.core.api_base | POST https://dummyjson.com/auth/refresh | params=None | headers=None | json={}
+2027-01-01 09:59:53,683 | INFO | src.core.api_base | -> 401 {"message": "Refresh token required"}
