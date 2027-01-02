@@ -1,0 +1,2 @@
+2027-01-02 09:27:23,014 | INFO | src.core.api_base | GET https://dummyjson.com/products | params={'limit': 'abc'} | headers=None | json=None
+2027-01-02 09:27:23,035 | INFO | src.core.api_base | -> 400 {"message": "Invalid 'limit' - should be a positive number"}
